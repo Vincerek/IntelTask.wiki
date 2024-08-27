@@ -1,7 +1,7 @@
 # Proxmox/Networking/Maas
 ## Contents
 1. [Proxmox Iso setup](#proxmox-iso-setup)
-2. [Proxmox Installation (Graphical)]
+2. [Proxmox Installation (Graphical)](#proxmox-installation-graphical)
 5. [Ceph Cluster Setup](#ceph-cluster-setup)
 
 ### Proxmox ISO Setup
