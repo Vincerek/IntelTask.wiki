@@ -1,7 +1,7 @@
 # Proxmox/Networking/Maas
 ## Contents
 1. [Proxmox Iso setup](###Proxmox-ISO-Setup)
--  [Ceph Cluster Setup](###Ceph-Cluster-Setup)
+5. [Ceph Cluster Setup](###Ceph-Cluster-Setup)
 
 ### Proxmox ISO Setup
 
