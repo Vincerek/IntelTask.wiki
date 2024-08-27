@@ -1,8 +1,8 @@
 # Proxmox/Networking/Maas
 ## Contents
 1. [Proxmox Iso setup](#proxmox-iso-setup)
+2. [Proxmox Installation (Graphical)]
 5. [Ceph Cluster Setup](#ceph-cluster-setup)
-5. [[Ceph Cluster Setup|### Ceph-Cluster-Setup]]
 
 ### Proxmox ISO Setup
 
@@ -16,9 +16,7 @@ To prepare your Proxmox ISO installation:
 4. Insert a USB drive (this drive may be formatted) and burn the ISO file to it.
 5. Once the ISO boot files are copied, insert the USB drive into the target computer to boot from the ISO.
 
-### Proxmox Installation
-
-**Proxmox Installation (Graphical)**
+### Proxmox Installation (Graphical)
 
 To install Proxmox using the graphical interface:
 
