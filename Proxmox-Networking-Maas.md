@@ -2,11 +2,11 @@
 ## Contents
 1. [Proxmox Iso setup](#proxmox-iso-setup)
 2. [Proxmox Installation (Graphical)](#proxmox-installation-graphical)
+3. [Creating a Proxmox Cluster](#creating-a-proxmox-cluster)
+4. [Networking Setup](#networking-setup)
 5. [Ceph Cluster Setup](#ceph-cluster-setup)
 
 ### Proxmox ISO Setup
-
-
 
 To prepare your Proxmox ISO installation:
 
