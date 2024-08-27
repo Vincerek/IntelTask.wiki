@@ -1,16 +1,11 @@
 ### Home
 
-**Welcome to the Proxmox Cluster Setup Wiki!**
+**Welcome to my IntelTask wiki!**
 
 This wiki provides comprehensive instructions on setting up and configuring a Proxmox cluster, including networking and Docker Swarm. Use the links below to navigate through the setup process:
 
-- [Proxmox Cluster Setup](Proxmox-Cluster-Setup)
-- [Proxmox ISO Setup](Proxmox-ISO-Setup)
-- [Proxmox Installation](Proxmox-Installation)
-- [Creating a Proxmox Cluster](Creating-a-Proxmox-Cluster)
-- [Networking Setup](Networking-Setup)
-- [Ceph Cluster Setup](Ceph-Cluster-Setup)
-- [Docker Swarm Setup](Docker-Swarm-Setup)
+- [Proxmox/Networking/Maas](Proxmox-Networking-Maas)
+- [Docker Swarm/Portainer/Ansible](Docker-Portainer-Ansible)
 
 ### Proxmox ISO Setup
 
