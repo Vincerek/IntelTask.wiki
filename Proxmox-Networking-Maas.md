@@ -1,8 +1,8 @@
 # Proxmox/Networking/Maas
 ## Contents
 1. [Proxmox Iso setup](###Proxmox-ISO-Setup)
-5. [Ceph Cluster Setup](###Ceph-Cluster-Setup)
-5. [[Ceph Cluster Setup|###Ceph-Cluster-Setup]]
+5. [Ceph Cluster Setup](###test1)
+5. [[Ceph Cluster Setup|### Ceph-Cluster-Setup]]
 
 ### Proxmox ISO Setup
 
@@ -49,7 +49,7 @@ To configure networking:
 1. Set up VLANs as required for your network topology.
 
 ### Ceph Cluster Setup
-
+### test1
 To create a Ceph cluster:
 
 1. On each Proxmox node (Pve1, Pve2, Pve3), go to `Ceph -> Install Ceph`.
