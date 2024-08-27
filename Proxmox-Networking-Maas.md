@@ -1,6 +1,7 @@
 # Proxmox/Networking/Maas
 ## Contents
 1. [Proxmox Iso setup](###Proxmox-ISO-Setup)
+-  [Ceph Cluster Setup](###Ceph-Cluster-Setup)
 
 ### Proxmox ISO Setup
 
@@ -29,8 +30,6 @@ To install Proxmox using the graphical interface:
 
 ### Creating a Proxmox Cluster
 
-**Creating a Proxmox Cluster**
-
 1. Access the Proxmox interface at the address set during installation.
 2. Navigate to `Datacenter -> Cluster -> Create Cluster`.
 3. Enter a name for the cluster and click 'Create'.
@@ -43,15 +42,12 @@ For additional nodes (e.g., Pve2, Pve3):
 
 ### Networking Setup
 
-**Networking Setup**
 
 To configure networking:
 
 1. Set up VLANs as required for your network topology.
 
 ### Ceph Cluster Setup
-
-**Ceph Cluster Setup**
 
 To create a Ceph cluster:
 
