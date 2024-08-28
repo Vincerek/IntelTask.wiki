@@ -28,4 +28,25 @@ wph7mdj6lzwtaivcofxesbuxk     pve3       Ready     Active         Reachable     
 ```
 
 ### Portainer
-    
+
+1. First, retrieve the stack YML manifest: 
+
+```
+curl -L https://downloads.portainer.io/ce2-21/portainer-agent-stack.yml -o portainer-agent-stack.yml
+``` 
+2. Use downloaded YML to deploy your stack:
+
+```
+docker stack deploy -c portainer-agent-stack.yml portainer
+```
+3. Log in to your Portainer Server instance by opening web browser and going to 
+```
+https://localhost:9443
+```
+Replace `localhost` with relevant ip address if needed
+
+4. You should be seeing the following screen, create the initial administrator user and continue.
+
+![image](https://github.com/user-attachments/assets/1a4f9ad9-2937-42e1-a2f5-d10a768b5eb4)
+
+5. To deploy other stack to the swarm 
