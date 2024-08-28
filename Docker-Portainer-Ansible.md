@@ -67,4 +67,20 @@ You must specify following confidential variables:
 
 2. Follow 5th step of the [portainer](#Portainer) using created `docker-compose.yml`
 3. Log in, and create your first Project
-4.
+4. `Key Store->New key` Give it a `KeyName` and select type `none`, then `Create`.
+5. `Repositories->New Repository`
+
+- Give it a `name`
+- Add `URL` to Github repository
+- Github `branch`
+- `Keyname` you created before
+
+![image](https://github.com/user-attachments/assets/c98ec97d-c33a-4a06-b2f4-bc39eac840de)
+
+6. `Envirnoment->New Envirnoment`
+
+- Give it a `EnvironmentKey` and save
+
+![image](https://github.com/user-attachments/assets/95ad3ff8-ab15-4231-8180-8b66a41629a8)
+
+
