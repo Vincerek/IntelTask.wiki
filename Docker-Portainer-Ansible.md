@@ -2,7 +2,7 @@
 ## Contents
 1. [Docker Swarm](#to-set-up-a-docker-swarm)
 2. [Portainer](#proxmox-installation-graphical)
-3. [Ansible (SemaphoreUI)](#creating-a-proxmox-cluster)
+3. [Ansible (SemaphoreUI)](#Ansible)
 4. [Ngix proxy manager](#networking-setup)
 5. [Clear ml]()
 
@@ -52,3 +52,7 @@ Replace `localhost` with relevant ip address if needed
 5. To deploy other stack to the swarm navigate to 
 
 `Home->Select Environments from the list->Stacks->Add stack->Give name and define/paste docker compose file->Deploy the stack`
+
+### Ansible
+
+1. Create a `docker-compose.yml` file with following content:
