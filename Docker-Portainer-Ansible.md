@@ -55,4 +55,4 @@ Replace `localhost` with relevant ip address if needed
 
 ### Ansible
 
-1. Create a `docker-compose.yml` file with following content:
+1. Create a `docker-compose.yml` file with following content: [docker-compose.yml](https://github.com/Vincerek/IntelTask/blob/main/ansilbe-semaphoreui.yml)
