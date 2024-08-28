@@ -49,4 +49,6 @@ Replace `localhost` with relevant ip address if needed
 
 ![image](https://github.com/user-attachments/assets/1a4f9ad9-2937-42e1-a2f5-d10a768b5eb4)
 
-5. To deploy other stack to the swarm 
+5. To deploy other stack to the swarm navigate to 
+
+`Home->Select Environments from the list->Stacks->Add stack->Give name and define/paste docker compose file->Deploy the stack`
