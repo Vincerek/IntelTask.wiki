@@ -83,4 +83,6 @@ You must specify following confidential variables:
 
 ![image](https://github.com/user-attachments/assets/95ad3ff8-ab15-4231-8180-8b66a41629a8)
 
+7. `Invetory->New Inventory->Ansible Invetory`
+
 
