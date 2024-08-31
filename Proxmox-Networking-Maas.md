@@ -89,3 +89,45 @@ If the database is successfully install you will need to reboot the server
 ```
 sudo reboot
 ```
+3. Create Database Server user, password and then database. Change `login` and `password`
+
+```
+sudo -i -u postgres psql -c "CREATE USER \"login\" WITH ENCRYPTED PASSWORD 'password'"
+```
+4. Create and configure the database for the user.
+
+Create database, use your `login` and change `databasename` to your likings.
+
+```
+sudo -i -u postgres createdb -O "login" "databasename"
+```
+Now the database is successfuly created. You need to edit the configuration of the databse by using below command:
+
+```
+sudo vi /etc/postgresql/14/main/pg_hba.conf
+```
+add below lines at the end of the configuration in the existing configuration of the above file 
+
+!!! USE YOUR'S `login` AND `databasename` !!!
+
+```
+host    databasename login 0/0     md5
+```
+![image](https://github.com/user-attachments/assets/f7324deb-9584-4663-bdfc-fdb53b2036ba)
+Now exit the file and save it.
+5. Initialize maas
+
+Now it will get installed, once the maas is installed you need to initialize with the `databasename`, host `login` and password `password`.
+
+```
+sudo maas init region+rack --database-uri "postgres://login:password@localhost/databasename"
+```
+
+6. Setup admin credentials for maas
+
+You will need to use below command to setup admin password;
+
+```
+sudo maas createadmin
+```
+Now you have to provide `Username`, `Password` and `Email`
