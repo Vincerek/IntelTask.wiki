@@ -151,3 +151,5 @@ You will need to use below command to setup admin password;
 sudo maas createadmin
 ```
 Now you have to provide `Username`, `Password` and `Email`
+
+7. Go to `http://localhost:5240/MAAS`  
