@@ -152,4 +152,15 @@ sudo maas createadmin
 ```
 Now you have to provide `Username`, `Password` and `Email`
 
-7. Go to `http://localhost:5240/MAAS`  
+7. Go to `http://localhost:5240/MAAS` and configure according to your network.
+
+8. At `http://localhost:5240/MAAS` go to -> `admin`->`Import SSH key` and uploud your public SSH Key.
+9. To deploy images on proxmox in the `OS` section select `Do not use any media` and then at `Network` select bridge you set when configurin maas.
+10.After booting the machine you have to select it in Maas and configure power information and reboot it. When rebooting select the machine->`Take Action`->`Commission`
+11.`Maas`->`Take Action`->`Deploy` and then reboot for the last time.
+12. To access this machine use 
+
+```
+ssh ubuntu@<MACHINE IP>
+```
+!!! YOU CAN ONLY ACCESS THIS MACHINE FROM MACHINE YOU PROVIDED PUBLIC SSH KEY OR BY SSH -J !!!
