@@ -47,7 +47,6 @@ To configure networking:
 1. Set up VLANs as required for your network topology.
 
 ### Ceph Cluster Setup
-### test1
 To create a Ceph cluster:
 
 1. On each Proxmox node (Pve1, Pve2, Pve3), go to `Ceph -> Install Ceph`.
