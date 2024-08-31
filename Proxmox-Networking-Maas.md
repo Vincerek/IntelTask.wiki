@@ -48,6 +48,8 @@ interface gigabitEthernet 1/0/6
   switchport mode general
   switchport general allowed vlan 10,20 tagged
   description "PVE1"
+![image](https://github.com/user-attachments/assets/13f8f4c3-58d3-4024-abcb-a6c4d313515b)
+
 
 **PVE 2**
 
@@ -55,6 +57,7 @@ interface gigabitEthernet 1/0/7
   switchport mode general
   switchport general allowed vlan 10,20 tagged
   description "PVE2"
+![image](https://github.com/user-attachments/assets/98c036ed-0ca0-428e-87ee-9c7caf1ea474)
 
 **PVE 3**
 
@@ -62,6 +65,7 @@ interface gigabitEthernet 1/0/8
   switchport mode general
   switchport general allowed vlan 10,20,302 tagged
   description "PVE3"
+![image](https://github.com/user-attachments/assets/e76dae23-3b4c-46bd-82ad-87c61b2bb675)
 
 ### Ceph Cluster Setup
 To create a Ceph cluster:
