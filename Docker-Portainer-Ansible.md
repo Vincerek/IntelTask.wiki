@@ -87,6 +87,6 @@ You must specify following confidential variables:
 
 8. `Invetory`->`New Inventory`->`Ansible Invetory`-> Name it, use created `CredentialsKeyName`, and then select Type `static` in which you specify a list of IP addresses
 
-9. `Task Templates`->`New Template`->Name your Template, type file name you want to use from Repository you assigned before, select Invetory, repository and Environment. You can also run cron making this task run periodically.
+9. `Task Templates`->`New Template`->Name your Template, type [yml](https://github.com/Vincerek/IntelTask/blob/main/PackageInstall.yml) file name you want to use from Repository you assigned before, select Invetory, repository and Environment. You can also run cron making this task run periodically.
 
 
