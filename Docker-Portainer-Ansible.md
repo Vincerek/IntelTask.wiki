@@ -1,12 +1,12 @@
 # Docker/Portainer/Ansible
 ## Contents
-1. [Docker Swarm](#to-set-up-a-docker-swarm)
+1. [Docker Swarm](#docker-swarm)
 2. [Portainer](#Portainer)
 3. [Ansible (SemaphoreUI)](#Ansible)
 4. [Ngix proxy manager](#ngix-proxy-manager)
 5. [Clear ml](#clear-ml)
 
-### To set up a Docker Swarm:
+###Docker Swarm:
 
 1. Install Docker on your desired machines.
 2. Create a Swarm by running `docker swarm init --advertise-addr <MANAGER-IP>`(MANAGER-IP in this example is the ip of PVE1) 
