@@ -1,5 +1,3 @@
-### Home
-
 **Welcome to my IntelTask wiki!**
 
 This wiki provides comprehensive instructions on setting up and configuring a Proxmox cluster, including networking and Docker Swarm. Use the links below to navigate through the setup process:
