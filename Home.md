@@ -7,6 +7,21 @@ This wiki provides comprehensive instructions on setting up and configuring a Pr
 - [Proxmox/Networking/Maas](Proxmox-Networking-Maas)
 - [Docker Swarm/Portainer/Ansible](Docker-Portainer-Ansible)
 
+
+### Concept
+
+Below setup allows you to create environment that is design to meet demands of modern software stacks
+
+
+## Layer 1 (physical connectivity)
+Physical connectivity diagram goes here
+
+## Layer 2
+Ethernet/vlan diagram goes here
+## Layer 3
+IP addressing diagram goes here
+
+
 ### Proxmox ISO Setup
 
 **Proxmox ISO Setup**
