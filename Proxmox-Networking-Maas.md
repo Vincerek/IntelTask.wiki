@@ -69,3 +69,23 @@ To add monitors:
 1. On Pve2 and Pve3, go to `Monitor -> Create`.
 
 ### Maas
+
+1. Installing maas on Ubuntu:
+
+```
+sudo snap install --channel=3.4 maas
+```
+Now maas is installed but you need to ensure to disable the timesynced service to avoid conflict with maas.
+```
+sudo systemctl disable --now systemd-timesyncd
+```
+2. Install and configure Postgres Database Server
+
+```
+sudo apt install -y postgresql
+```
+If the database is successfully install you will need to reboot the server
+
+```
+sudo reboot
+```
