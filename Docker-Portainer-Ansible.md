@@ -77,17 +77,21 @@ You must specify following confidential variables:
 
 ![image](https://github.com/user-attachments/assets/c98ec97d-c33a-4a06-b2f4-bc39eac840de)
 
-6. `Envirnoment`->`New Envirnoment`
+6. Creating new Envirnoment 
+`Envirnoment`->`New Envirnoment`
 
 - Give it a `EnvironmentKey` and save
 
 ![image](https://github.com/user-attachments/assets/95ad3ff8-ab15-4231-8180-8b66a41629a8)
 
-7.`Key Store->New key` Give it a `CredentialsKeyName` and select type `Login wiht password`, then provide your "standard" `login` and `password`, then `Create`.
+7. Creating `CredentialsKeyName`
+`Key Store->New key` Give it a `CredentialsKeyName` and select type `Login wiht password`, then provide your "standard" `login` and `password`, then `Create`.
 
-8. `Invetory`->`New Inventory`->`Ansible Invetory`-> Name it, use created `CredentialsKeyName`, and then select Type `static` in which you specify a list of IP addresses
+8. Creating new Invetory 
+`Invetory`->`New Inventory`->`Ansible Invetory`-> Name it, use created `CredentialsKeyName`, and then select Type `static` in which you specify a list of IP addresses
 
-9. `Task Templates`->`New Template`->Name your Template, type [yml](https://github.com/Vincerek/IntelTask/blob/main/PackageInstall.yml) file name you want to use from Repository you assigned before, select Invetory, repository and Environment. You can also run cron making this task run periodically.
+9. Creating new Task
+`Task Templates`->`New Template`->Name your Template, type [yml](https://github.com/Vincerek/IntelTask/blob/main/PackageInstall.yml) file name you want to use from Repository you assigned before, select Invetory, repository and Environment. You can also run cron making this task run periodically.
 
 ### Ngix proxy manager:
 1. Deploy [Ngix.yml](https://github.com/Vincerek/IntelTask/blob/main/NgixInstall.yml) stack through portainer using step 5 [Portainer](#Portainer).
