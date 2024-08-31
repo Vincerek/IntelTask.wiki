@@ -42,24 +42,26 @@ For additional nodes (e.g., Pve2, Pve3):
 
 ### Networking Setup
 
-** PVE 1 **
-#
+**PVE 1**
+
 interface gigabitEthernet 1/0/6
   switchport mode general
   switchport general allowed vlan 10,20 tagged
   description "PVE1"
 
-#
+**PVE 2**
+
 interface gigabitEthernet 1/0/7
   switchport mode general
   switchport general allowed vlan 10,20 tagged
   description "PVE2"
 
+**PVE 3**
+
 interface gigabitEthernet 1/0/8
   switchport mode general
   switchport general allowed vlan 10,20,302 tagged
   description "PVE3"
-
 
 ### Ceph Cluster Setup
 To create a Ceph cluster:
