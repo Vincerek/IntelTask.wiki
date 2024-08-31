@@ -90,7 +90,7 @@ You must specify following confidential variables:
 9. `Task Templates`->`New Template`->Name your Template, type [yml](https://github.com/Vincerek/IntelTask/blob/main/PackageInstall.yml) file name you want to use from Repository you assigned before, select Invetory, repository and Environment. You can also run cron making this task run periodically.
 
 ### Ngix proxy manager:
-1. 
+1. Deploy [Ngix.yml](https://github.com/Vincerek/IntelTask/blob/main/NgixInstall.yml) stack through portainer using step 5 [Portainer](#Portainer).
 
 
 ### Clear-ml:
