@@ -3,8 +3,8 @@
 1. [Docker Swarm](#to-set-up-a-docker-swarm)
 2. [Portainer](#Portainer)
 3. [Ansible (SemaphoreUI)](#Ansible)
-4. [Ngix proxy manager](#networking-setup)
-5. [Clear ml]()
+4. [Ngix proxy manager](#ngix-proxy-manager)
+5. [Clear ml](#clear-ml)
 
 ### To set up a Docker Swarm:
 
@@ -89,4 +89,10 @@ You must specify following confidential variables:
 
 9. `Task Templates`->`New Template`->Name your Template, type [yml](https://github.com/Vincerek/IntelTask/blob/main/PackageInstall.yml) file name you want to use from Repository you assigned before, select Invetory, repository and Environment. You can also run cron making this task run periodically.
 
+### Ngix proxy manager:
+1. 
 
+
+### Clear-ml:
+
+- TO DO
