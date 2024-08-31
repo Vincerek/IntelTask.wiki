@@ -5,6 +5,7 @@
 3. [Creating a Proxmox Cluster](#creating-a-proxmox-cluster)
 4. [Networking Setup](#networking-setup)
 5. [Ceph Cluster Setup](#ceph-cluster-setup)
+5. [Maas](#maas)
 
 ### Proxmox ISO Setup
 
@@ -66,3 +67,5 @@ To create a Pool:
 To add monitors:
 
 1. On Pve2 and Pve3, go to `Monitor -> Create`.
+
+### Maas
